@@ -18,7 +18,7 @@
 \subsection{第4法：概念判断与增长阶}\label{mat:limits_35:k04}
 \begin{method}{第4法：概念判断与增长阶}\textbf{适用条件} 有界乘无穷小或可直接比较增长。\par\textbf{实施与依据} 先将表达式分成有界因子与趋零因子，或取对数比较增长。\end{method}
 \begin{example}{专题例题｜第4法：概念判断与增长阶}{难度：$\star\star$}
-\textbf{题目} 求$\lim_{x\to\infty}x^3\e^{-x}$。\par\textbf{思路与解答} 对数$3\ln x-x\to-\infty$，故极限0；也可连续三次洛必达。\par\textbf{方法点评与边界} 指数压过固定幂，不能推广到指数参数也变化而未经比较的情形。
+\textbf{题目} 求$\lim_{x\to+\infty}x^3\e^{-x}$。\par\textbf{思路与解答} 对数$3\ln x-x\to-\infty$，故极限0；也可连续三次洛必达。\par\textbf{方法点评与边界} 指数压过固定幂，不能推广到指数参数也变化而未经比较的情形。
 \end{example}
 \subsection{第5法：子列判别}\label{mat:limits_35:k05}
 \begin{method}{第5法：子列判别}\textbf{适用条件} 振荡数列或奇偶递推。\par\textbf{实施与依据} 两子列不同则发散；若奇偶两子列同趋$L$则全列趋$L$。\end{method}
@@ -38,7 +38,7 @@
 \subsection{第8法：无穷大转无穷小}\label{mat:limits_35:k08}
 \begin{method}{第8法：无穷大转无穷小}\textbf{适用条件} 自变量趋于无穷，适合倒数代换。\par\textbf{实施与依据} 令$t=\frac{1}{x}$，把过程转至$0^+$或$0$。\end{method}
 \begin{example}{专题例题｜第8法：无穷大转无穷小}{难度：$\star\star$}
-\textbf{题目} 求$\lim_{x\to\infty}x\ln(1+\frac{1}{x})$。\par\textbf{思路与解答} 令$t=\frac{1}{x}\to0^+$，变为$\frac{\ln(1+t)}{t}\to1$。\par\textbf{方法点评与边界} 代换后方向也要改变。
+\textbf{题目} 求$\lim_{x\to\infty}x\ln(1+\frac{1}{x})$。\par\textbf{思路与解答} 令$t=\frac{1}{x}\to0$（$x\to+\infty$与$x\to-\infty$分别对应$0^+$与$0^-$），变为$\frac{\ln(1+t)}{t}\to1$。\par\textbf{方法点评与边界} 代换后方向也要改变。
 \end{example}
 \subsection{第9法：有理化}\label{mat:limits_35:k09}
 \begin{method}{第9法：有理化}\textbf{适用条件} 根式相减造成消去。\par\textbf{实施与依据} 乘共轭，必要时连续有理化两次。\end{method}
